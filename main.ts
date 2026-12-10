@@ -4,6 +4,7 @@ namespace SpriteKind {
 sprites.onOverlap(SpriteKind.Player, SpriteKind.fusta, function (sprite, otherSprite) {
     if (controller.A.isPressed()) {
         fusta_recollida += 10
+        tronc.startEffect(effects.ashes, 200)
         tronc.setPosition(randint(20, 120), randint(80, 100))
     }
 })
